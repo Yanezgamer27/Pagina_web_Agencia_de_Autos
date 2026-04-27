@@ -272,11 +272,11 @@ $resultado = $conexion->query($sql);
         <div class="info-texto">
             <h2>Showroom Santa Fe</h2>
             <p>📍 Av. Vasco de Quiroga 3800, Santa Fe, CDMX</p>
-            <p>📞 Ventas: 55 1234 5678</p>
+            <p>📞 Ventas: 52 7228353292</p>
             
-            <a href="https://wa.me/525512345678" class="btn-whatsapp">Contactar por WhatsApp</a>
+            <a href="https://wa.me/527228353292" class="btn-whatsapp">Contactar por WhatsApp</a>
             
-            <a href="https://www.instagram.com/TU_USUARIO" target="_blank" class="btn-instagram">
+            <a href="https://www.instagram.com/luisyanez26?igsh=MW5uNTE2aTdja2xiMw==" target="_blank" class="btn-instagram">
                 <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" style="width: 20px; vertical-align: middle; margin-right: 10px;">
                 Síguenos en Instagram
             </a>
