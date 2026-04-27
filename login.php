@@ -1,21 +1,21 @@
 <?php
 session_start();
 
-// 1. Aquí guardamos el HASH, ya no la contraseña real
-$usuario_correcto = "admin";
-$password_hash = '$2y$10$vO.mO50t8YvXmS4uE9JzSuXFk.7yQWjG9T5kG9P9.O/3L5x9Z4v3q'; 
+// Configuración de acceso actualizada
+$usuario_correcto = "Yanezgamer27";
+$password_hash = '$2y$10$0P/9bqmxwXjQprtkbcGeKOwsTI3rMSJc8j3kN0RVmt6Wh5ElMDRza'; // Hash para LYR270106*
 
 if (isset($_POST['login'])) {
     $usuario_ingresado = $_POST['usuario'];
     $password_ingresada = $_POST['password'];
 
-    // Cambia la línea del IF por esta:
-    if ($usuario_ingresado === $usuario_correcto && $password_ingresada === "12345") {
+    // Validación con el nuevo usuario y la contraseña cifrada
+    if ($usuario_ingresado === $usuario_correcto && password_verify($password_ingresada, $password_hash)) {
         $_SESSION['admin_logeado'] = true;
+        $_SESSION['nombre_usuario'] = "Yanezgamer27"; // Guardamos tu nombre para el saludo
         header("Location: panel.php");
         exit();
     } else {
-        // ESTO ES LO ÚNICO QUE AGREGUÉ PARA QUE EL MENSAJE FUNCIONE
         $error = "Acceso denegado";
     }
 }

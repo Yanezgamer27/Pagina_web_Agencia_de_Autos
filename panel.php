@@ -27,7 +27,7 @@ $resultado = $conexion->query("SELECT * FROM vehiculos");
     <div class="container">
         <h1>Panel Administrativo</h1>
         <div class="header-panel">
-            <span>Bienvenido, Admin</span>
+            <span>Bienvenido, Yanezgamer27</span>
             <div>
                 <a href="agregar.php" class="btn-add">+ Agregar Auto</a>
                 <a href="logout.php" class="btn-logout" style="margin-left: 20px;">Cerrar Sesión</a>
